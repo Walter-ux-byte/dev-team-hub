@@ -8,3 +8,4 @@ New-Item -ItemType Directory -Path equipo -Force | Out-Null
 > 'El código limpio es el mejor regalo para tu equipo.'
 '@ | Out-File -FilePath equipo\estudiante-b.md -Encoding utf8
 Get-Content equipo\estudiante-b.md
+## GitHub: @LIONARSH
